@@ -1,40 +1,58 @@
 <div align="center">
 
-<img src="docs/screenshots/banner.png" alt="Bezel: your Android phone, on your Mac" width="100%">
+<img src="docs/screenshots/hero.png" alt="Bezel: your phone and Mac, as one" width="100%">
 
 <br>
 
 ![macOS](https://img.shields.io/badge/Mac%20app-macOS-black?logo=apple&logoColor=white)
 ![Android](https://img.shields.io/badge/Phone%20app-Android-3DDC84?logo=android&logoColor=white)
-![Version](https://img.shields.io/badge/version-v117-D14B4B)
+![Version](https://img.shields.io/badge/version-v117-4ADE9B)
 
 ### [⬇️ Download for Mac](https://github.com/shadow011-dev/bezel-app/releases/latest/download/Bezel-mac.zip) &nbsp;·&nbsp; [⬇️ Download for Android](https://github.com/shadow011-dev/bezel-app/releases/latest/download/Bezel-android.apk)
 
-[All releases](https://github.com/shadow011-dev/bezel-app/releases) · [Features](#features) · [Screenshots](#screenshots) · [Install](#install)
+[All releases](https://github.com/shadow011-dev/bezel-app/releases) · [What it does](#what-bezel-does) · [How Flick works](#how-flick-works) · [Screenshots](#screenshots) · [Install](#install)
 
 </div>
 
----
+<br>
 
-## What is Bezel?
+<img src="docs/screenshots/product.png" alt="Bezel on a Mac showing Phone files, with the phone beside it" width="100%">
 
-Bezel is a Mac app and an Android app that work as a pair, so your phone feels like part of your Mac.
+## What Bezel does
 
-On the Mac you can mirror and control the phone, browse its files and photos, and use its camera as a webcam. On the phone you can control the Mac: play and pause media, lock it, change brightness and volume, and use the phone as a trackpad and keyboard.
+Bezel is a Mac app and an Android app that work as a pair, so your phone feels like part of your Mac. Flick a photo off your phone and it lands on your Mac. Mirror the screen, borrow the camera, and turn the phone into a trackpad.
 
-## Features
+<img src="docs/screenshots/features.png" alt="Bezel features: Flick, phone webcam, trackpad and keyboard, clipboard sync, lock and unlock, Mac controls, phone files and screen mirror" width="100%">
 
-| | |
-|---|---|
-| 📱 **Screen mirror** | See and control your phone in a Mac window. Three quality modes: **Sharp**, **Native** and **Turbo**. |
-| 🔌 **Wi-Fi, wireless or USB** | Connect over Wi-Fi with the Bezel app, Wireless debugging, or a USB cable. Pair once with a QR code. |
-| 📁 **Files** | Browse the phone's files from the Mac and drag and drop between the two. |
-| 🖼️ **Gallery** | Look through the phone's photos on the Mac. |
-| 🎥 **Webcam** | Use the front or back camera as a Mac webcam at 720p, 1080p or 4K, 30 or 60 fps. |
-| ⚡ **Flick** | Open a photo or file on the phone, flick it toward the Mac, and it arrives with an animation you choose: Pop, Drop, Slide or Zoom. |
-| 🖱️ **Trackpad and keyboard** | Use the phone as a Mac trackpad and a full Mac keyboard, including media, brightness and volume keys. |
-| 🎛️ **Mac controls on the phone** | Play and pause, lock the Mac, and set brightness and volume. |
-| 🔋 **Mac battery** | See your Mac's battery on the phone, with a learned estimate while the Mac is asleep or offline. |
+<sub>Flick · Phone webcam (front or back camera, up to 4K at 60 fps) · Trackpad and keyboard · Clipboard sync · Lock and unlock · Mac controls · Phone files · Screen mirror</sub>
+
+## How Flick works
+
+<div align="center">
+  <img src="docs/screenshots/flick.webp" alt="Animation: open a photo on the phone, flick it toward the Mac, and it lands on the Mac screen" width="100%">
+  <br><sub><a href="docs/screenshots/flick.mp4">Watch as a video</a></sub>
+</div>
+
+1. **Open** a photo or file on your phone.
+2. **Flick** the phone toward your Mac.
+3. It **lands on your Mac** with the animation you picked (Pop, Drop, Slide or Zoom).
+
+Keep Bezel open on the Mac and the phone connected. Everything you flick is kept on the Phone files page, ready to open or save.
+
+## A Mac battery estimate that learns
+
+See your Mac's battery on your phone. When the Mac goes offline or to sleep, Bezel keeps estimating it from how fast it was draining, then checks that guess against the real number the next time the Mac is back.
+
+<table>
+  <tr>
+    <td width="50%" valign="top"><img src="docs/screenshots/battery-online.png" alt="Mac battery card while online, with the last guess compared to the real value"></td>
+    <td width="50%" valign="top"><img src="docs/screenshots/battery-offline.png" alt="Mac battery card while the Mac is offline, showing an estimate"></td>
+  </tr>
+  <tr>
+    <td align="center"><sub><b>Online</b>: the real number, plus how close the last guess was</sub></td>
+    <td align="center"><sub><b>Offline</b>: an estimate that keeps learning</sub></td>
+  </tr>
+</table>
 
 ## Screenshots
 
@@ -58,10 +76,6 @@ On the Mac you can mirror and control the phone, browse its files and photos, an
     <td align="center"><sub><b>Flick</b>: choose how files arrive</sub></td>
   </tr>
 </table>
-
-<img src="docs/screenshots/mac-trackpad.png" alt="Trackpad and keyboard settings on Mac" width="60%">
-
-<sub><b>Trackpad &amp; Keyboard</b>: let your phone control your Mac</sub>
 
 ### Android app
 
